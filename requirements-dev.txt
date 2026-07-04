@@ -1,0 +1,7 @@
+seaborn
+matplotlib
+jupyter
+jupyterlab
+black
+flake8
+pytest

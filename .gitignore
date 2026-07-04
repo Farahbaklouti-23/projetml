@@ -1,0 +1,20 @@
+# Environment Python
+venv/
+__pycache__/
+*.pyc
+
+# ML / tracking
+mlruns/
+mlflow.db
+
+# Tests temporaires
+test_env/
+test_env.py
+
+# Models (optionnel si trop lourds)
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# System files
+.DS_Store
